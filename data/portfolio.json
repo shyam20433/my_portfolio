@@ -1,0 +1,213 @@
+
+{
+  "name": "Shyamsundar SS",
+  "title": "M.Sc Data Science Student at Coimbatore Institute of Technology",
+  "email": "shyamsundar93424@gmail.com",
+  "phone": "9342437946",
+  "location": "Annur, Coimbatore, Tamil Nadu, India",
+  "about": {
+    "description": "I'm Shyamsundar, pursuing M.Sc. Data Science with a strong foundation in Python. I love coding and enjoy building web and machine learning projects.",
+    "stats": [
+      {
+        "number": "5+",
+        "label": "Projects Built"
+      },
+      {
+        "number": "200+",
+        "label": "LeetCode Problems Solved"
+      },
+      {
+        "number": "100+",
+        "label": "Day Coding Streak"
+      }
+    ]
+  },
+  "skills": {
+    "categories": [
+      {
+        "title": "Programming Languages",
+        "skills": [
+          {
+            "name": "Python",
+            "proficiency": 85
+          },
+          {
+            "name": "HTML/CSS/JS",
+            "proficiency": 79
+          },
+          {
+            "name": "SQL",
+            "proficiency": 80
+          },
+          {
+            "name": "Flask",
+            "proficiency": 75
+          },
+          {
+            "name": "Java",
+            "proficiency": 40
+          }
+        ]
+      },
+      {
+        "title": "Libraries & Frameworks",
+        "skills": [
+          {
+            "name": "Flask",
+            "proficiency": 75
+          },
+          {
+            "name": "NumPy",
+            "proficiency": 80
+          },
+          {
+            "name": "Pandas",
+            "proficiency": 80
+          }
+        ]
+      },
+      {
+        "title": "Soft Skills",
+        "skills": [
+          {
+            "name": "Positive",
+            "proficiency": 95
+          },
+          {
+            "name": "Consistent",
+            "proficiency": 90
+          },
+          {
+            "name": "Creative",
+            "proficiency": 90
+          },
+          {
+            "name": "Adaptable",
+            "proficiency": 85
+          },
+          {
+            "name": "Problem Solving",
+            "proficiency": 90
+          }
+        ]
+      }
+    ],
+    "software": [
+      "N8N",
+      "GitHub",
+      "VS Code",
+      "PyCharm",
+      "MongoDB",
+      "MySQL",
+      "Postman",
+      "AWS EC2",
+      "Render",
+      "PowerBI"
+    ]
+  },
+  "experience": [
+    {
+      "title": "Fresher",
+      "company": "",
+      "period": "",
+      "location": "",
+      "description": "Currently seeking opportunities to apply my skills and knowledge in real-world projects.",
+      "achievements": [],
+      "technologies": []
+    },
+    {
+      "title": "M.Sc Data Science",
+      "company": "Coimbatore Institute of Technology",
+      "period": "2023–2028 (Current)",
+      "location": "Coimbatore, Tamil Nadu",
+      "description": "CGPA: 8.70 (up to 4th sem)",
+      "achievements": [],
+      "technologies": []
+    },
+    {
+      "title": "School",
+      "subtitle": "Bio-Math",
+      "company": "KG Matric School, Annur, Coimbatore",
+      "location": "Annur, Coimbatore",
+      "period": "2022-2023",
+      "description": "89.66% in board exams",
+      "achievements": [],
+      "technologies": []
+    }
+  ],
+  "education": [
+    {
+      "degree": "M.Sc Data Science",
+      "institution": "Coimbatore Institute of Technology",
+      "period": "2023–2028 (Current)",
+      "cgpa": "8.70 (up to 4th sem)"
+    },
+    {
+      "degree": "Schooling (Bio-Math)",
+      "institution": "KG Matric School, Annur, Coimbatore",
+      "period": "Board",
+      "cgpa": "89.66%"
+    }
+  ],
+  "certifications": [
+    "Python Basic Certificate ~ HackerRank",
+    "Problem Solving Certificate ~ HackerRank",
+    "SQL Basic Certificate ~ HackerRank",
+    "Participated in Melinia Hackathon at Coimbatore Institute of Technology",
+    "Participated in ColigoAI Hackathon [Finalist]",
+    "Earned 50-day , 100-day and 200-day consistency badges on LeetCode",
+    "Earned Pandas Badge On Leetcode"
+  ],
+  "roles": [
+    {
+      "icon": "fa-thumbtack",
+      "title": "Event Management Head – Datalytics Tech Club (27-member team)",
+      "details": [
+        "Organized and managed both technical and non-technical events.",
+        "Led coordination, logistics, and team collaboration for successful execution."
+      ]
+    },
+    {
+      "icon": "fa-medal",
+      "title": "Sports Captain – School Football Team",
+      "details": [
+        "Led the team in inter-school tournaments and practice sessions.",
+        "Fostered teamwork, discipline, and sportsmanship among team members."
+      ]
+    }
+  ],
+  "interests": [
+    "Web Development",
+    "Frontend",
+    "SQL",
+    "AI Tools",
+    "Machine Learning"
+  ],
+  "social_links": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/_shyam_jr_11?igsh=c2Q2Y3F5OWhydTgx",
+      "icon": "instagram"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/shyamsundar-s-s-80117931a/",
+      "icon": "linkedin"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/shyam20433",
+      "icon": "github"
+    },
+    {
+      "name": "LeetCode",
+      "url": "https://leetcode.com/u/shyam_jr_11/",
+      "icon": "code-branch"
+    },
+    {
+      "name": "HackerRank",
+      "url": "https://www.hackerrank.com/profile/h71762332040",
+      "icon": "code"
+    }
+  ]
+}
